@@ -231,6 +231,12 @@ nav a[aria-current]{opacity:1;color:var(--gold)}
   .lb{padding:12px}
   .lbX{top:max(12px,env(safe-area-inset-top));right:14px}
 }
+
+/* fixes: preview above thumbnail, lighter player */
+.vid iframe.pv{z-index:1}
+.lb{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(4,4,6,.94)}
+body.lbon .glass{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.lbon .track{animation-play-state:paused!important}
 </style>
 </head>
 <body>
@@ -537,9 +543,9 @@ function openPlayer(it){
     box.innerHTML=`<video src="${it.dataset.mp4.replace(/"/g,"&quot;")}" controls autoplay playsinline></video>`;
   }else return;
   lastFocus=document.activeElement;
-  $("lb").classList.add("on");document.body.style.overflow="hidden";$("lbX").focus();
+  $("lb").classList.add("on");document.body.classList.add("lbon");document.querySelectorAll("#heroVid video").forEach(v=>v.pause());document.body.style.overflow="hidden";$("lbX").focus();
 }
-function closePlayer(){$("lb").classList.remove("on");$("lbBox").innerHTML="";document.body.style.overflow="";if(lastFocus&&lastFocus.focus)lastFocus.focus();lastFocus=null}
+function closePlayer(){$("lb").classList.remove("on");document.body.classList.remove("lbon");document.querySelectorAll("#heroVid video").forEach(v=>v.play().catch(()=>{}));$("lbBox").innerHTML="";document.body.style.overflow="";if(lastFocus&&lastFocus.focus)lastFocus.focus();lastFocus=null}
 $("lbX").onclick=closePlayer;
 $("lb").addEventListener("click",e=>{if(e.target===$("lb"))closePlayer()});
 document.addEventListener("keydown",e=>{
