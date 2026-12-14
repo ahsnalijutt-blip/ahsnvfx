@@ -1,0 +1,98 @@
+{
+  "name": "Ahsan VFX",
+  "tagline": "VFX artist and filmmaker. I make cinematic films and the Blender tools behind them.",
+  "heroVideo": "",
+  "showreel": "",
+  "email": "ahsnalijutt@gmail.com",
+  "formEndpoint": "",
+  "links": [
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/@ahsn_vfx"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ahsn_vfx/"
+    },
+    {
+      "label": "WhatsApp",
+      "url": "https://wa.me/923301459028"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Film title",
+      "tag": "Film",
+      "url": ""
+    },
+    {
+      "title": "VFX breakdown",
+      "tag": "VFX",
+      "url": ""
+    },
+    {
+      "title": "Brand video",
+      "tag": "Brand",
+      "url": ""
+    },
+    {
+      "title": "Reel one",
+      "tag": "Reel",
+      "url": "",
+      "type": "reel"
+    },
+    {
+      "title": "Reel two",
+      "tag": "Reel",
+      "url": "",
+      "type": "reel"
+    },
+    {
+      "title": "Reel three",
+      "tag": "Reel",
+      "url": "",
+      "type": "reel"
+    }
+  ],
+  "addons": [
+    {
+      "name": "MetaHuman to Blender",
+      "version": "1.0.0",
+      "kind": "free",
+      "price": "",
+      "url": "https://github.com",
+      "image": "",
+      "desc": "Imports a MetaHuman into Blender with all body materials, builds 52 ARKit blend shapes, generates a control armature, retargets Mixamo animations and transfers shape keys."
+    },
+    {
+      "name": "Quick Rig Pro",
+      "version": "0.9.0",
+      "kind": "paid",
+      "price": "$9",
+      "url": "#",
+      "image": "",
+      "desc": "One-click control rig for any humanoid mesh, with IK and FK switching. Sample entry, replace with your own."
+    },
+    {
+      "name": "Shot Lighting Presets",
+      "version": "1.2.0",
+      "kind": "free",
+      "price": "",
+      "url": "#",
+      "image": "",
+      "desc": "A pack of cinematic lighting setups you can drop into any Blender scene. Sample entry, replace with your own."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Sample testimonial. Replace this with a real quote from a client or collaborator.",
+      "name": "Client name",
+      "role": "Director, Studio name"
+    },
+    {
+      "quote": "Another sample. Delete these two entries if you do not have quotes yet and the section hides itself.",
+      "name": "Collaborator name",
+      "role": "Producer, Company"
+    }
+  ]
+}
