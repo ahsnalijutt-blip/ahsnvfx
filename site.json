@@ -21,6 +21,18 @@
   ],
   "videos": [
     {
+      "title": "Blender track",
+      "tag": "vfx",
+      "url": "https://youtube.com/shorts/c5Vk6kpGv18",
+      "type": "reel"
+    },
+    {
+      "title": "Ramayana vfx",
+      "tag": "Vfx ",
+      "url": "https://youtube.com/shorts/pripeVB8ii8",
+      "type": "reel"
+    },
+    {
       "title": "ALIEN UFO VFX",
       "tag": "vfx",
       "url": "https://youtube.com/shorts/481XZR3xFr4",
@@ -55,39 +67,6 @@
       "tag": "Vfx ",
       "url": "https://youtu.be/SeRZB8WuMFQ",
       "type": "video"
-    },
-    {
-      "title": "Film title",
-      "tag": "Film",
-      "url": ""
-    },
-    {
-      "title": "VFX breakdown",
-      "tag": "VFX",
-      "url": ""
-    },
-    {
-      "title": "Brand video",
-      "tag": "Brand",
-      "url": ""
-    },
-    {
-      "title": "Reel one",
-      "tag": "Reel",
-      "url": "",
-      "type": "reel"
-    },
-    {
-      "title": "Reel two",
-      "tag": "Reel",
-      "url": "",
-      "type": "reel"
-    },
-    {
-      "title": "Reel three",
-      "tag": "Reel",
-      "url": "",
-      "type": "reel"
     }
   ],
   "addons": [
