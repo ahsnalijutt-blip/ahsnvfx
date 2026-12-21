@@ -100,11 +100,20 @@
   ],
   "models": [
     {
+      "name": "Wooden Cart ",
+      "kind": "free",
+      "price": "",
+      "url": "https://drive.google.com/file/d/1-bZsBzVyR7s1mSMu__oc-7klszl4apny/view?usp=drive_link",
+      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/Cart%203D%20model%20preview.webp?raw=true",
+      "preview": "",
+      "desc": "**Premium Wooden Cart 3D Model**\n\nA highly detailed, fully rigged wooden cart featuring clean topology, 4K textures, realistic PBR materials, and custom animation controls. Perfect for animations, games, cinematic scenes, and professional 3D projects. Ready to use and animate!"
+    },
+    {
       "name": "Hulk 3d model",
       "kind": "free",
       "price": "",
       "url": "https://drive.google.com/file/d/1Llkrx6QjpS6XtgunCJ5arrTD8zu2m-02/view?usp=sharing",
-      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/3d-character-poster-9x16.png?raw=true",
+      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/Hulk%203D%20model%20preview.webp?raw=true",
       "preview": "",
       "desc": "Original 3D character model, sculpted and modeled in Blender.\n\nA fully textured, full-body character with a built-in transformation: a single shape key slider morphs a normal human body into a massive, muscular Hulk form, so one model gives you both looks.\n\nFeatures\n- 52 ARKit-compatible facial blendshapes, ready for iPhone face tracking and facial animation\n- Human to Hulk transformation controlled by one shape key slider\n- Detailed muscle sculpt and skin texturing\n- Rendered in Blender (Cycles)\n\nCreated by Ahsan VFX"
     }
