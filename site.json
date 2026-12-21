@@ -1,7 +1,7 @@
 {
   "name": "Ahsan VFX",
   "tagline": "VFX artist and filmmaker. I make cinematic films and the Blender tools behind them.",
-  "heroVideo": "",
+  "heroVideo": "https://res.cloudinary.com/pyfid7ye/video/upload/v1797350998/Hero_Video.mp4",
   "showreel": "",
   "email": "ahsnalijutt@gmail.com",
   "formEndpoint": "",
@@ -20,6 +20,24 @@
     }
   ],
   "videos": [
+    {
+      "title": "Hulk transformation in blender",
+      "tag": "Breakdown",
+      "url": "https://youtube.com/shorts/RJtAmDXKcHY",
+      "type": "reel"
+    },
+    {
+      "title": "Vfx_cgi short",
+      "tag": "Vfx short",
+      "url": "https://youtube.com/shorts/SCq76TkGRco",
+      "type": "reel"
+    },
+    {
+      "title": "Free Fire Cgi short video ",
+      "tag": "CGI short ",
+      "url": "https://youtube.com/shorts/bK42DUbloaA",
+      "type": "reel"
+    },
     {
       "title": "Blender track",
       "tag": "vfx",
@@ -46,56 +64,49 @@
     },
     {
       "title": "😍Track ANY Shot for Blender",
-      "tag": "Vfx",
+      "tag": "Tutorial",
       "url": "https://youtu.be/zRuMtFSoLdw",
       "type": "video"
     },
     {
       "title": "Thor Vfx video inside Blender",
-      "tag": "Vfx ",
+      "tag": "vfx breakdown",
       "url": "https://youtu.be/4LQQbj93wmk",
       "type": "video"
     },
     {
       "title": " Shang-Chi VFX Breakdown",
-      "tag": "Vfx",
+      "tag": "vfx breakdown",
       "url": "https://youtu.be/EJnAsNQ3H74",
       "type": "video"
     },
     {
       "title": "Avengers: Iron Man",
-      "tag": "Vfx ",
+      "tag": "vfx breakdown",
       "url": "https://youtu.be/SeRZB8WuMFQ",
       "type": "video"
     }
   ],
   "addons": [
     {
-      "name": "MetaHuman to Blender",
-      "version": "1.0.0",
+      "name": "Meta_Gen",
+      "version": "v1.2.3",
       "kind": "free",
       "price": "",
-      "url": "https://github.com",
-      "image": "",
-      "desc": "Imports a MetaHuman into Blender with all body materials, builds 52 ARKit blend shapes, generates a control armature, retargets Mixamo animations and transfers shape keys."
-    },
+      "url": "https://drive.google.com/file/d/1qrfRlREKmHYmGH6l3w_RP-njo04dglLo/view?usp=sharing",
+      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/Meta_Gen-Poster.png?raw=true",
+      "desc": "**Meta_Gen | Unreal Engine to Blender**\n\nDeveloped by **Ahsn_VFX**\n\nMeta_Gen is an all-in-one Blender addon designed to streamline Unreal Engine MetaHuman workflows with powerful one-click tools.\n\n**Key Features:**\n- One-Click MetaHuman Import with clean topology and all textures.\n- 52 ARKit Blend Shape Baker.\n- One-Click Rigify Control Rig Generator.\n- Mixamo Animation Retargeting.\n- Shape Key Transfer.\n\nSimplify your workflow. Save time. Focus on creating.\n\n**Meta_Gen – Your Ultimate MetaHuman Workflow Solution for Blender.**"
+    }
+  ],
+  "models": [
     {
-      "name": "Quick Rig Pro",
-      "version": "0.9.0",
-      "kind": "paid",
-      "price": "$9",
-      "url": "#",
-      "image": "",
-      "desc": "One-click control rig for any humanoid mesh, with IK and FK switching. Sample entry, replace with your own."
-    },
-    {
-      "name": "Shot Lighting Presets",
-      "version": "1.2.0",
+      "name": "Hulk 3d model",
       "kind": "free",
       "price": "",
-      "url": "#",
-      "image": "",
-      "desc": "A pack of cinematic lighting setups you can drop into any Blender scene. Sample entry, replace with your own."
+      "url": "https://drive.google.com/file/d/1Llkrx6QjpS6XtgunCJ5arrTD8zu2m-02/view?usp=sharing",
+      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/3d-character-poster-9x16.png?raw=true",
+      "preview": "",
+      "desc": "Original 3D character model, sculpted and modeled in Blender.\n\nA fully textured, full-body character with a built-in transformation: a single shape key slider morphs a normal human body into a massive, muscular Hulk form, so one model gives you both looks.\n\nFeatures\n- 52 ARKit-compatible facial blendshapes, ready for iPhone face tracking and facial animation\n- Human to Hulk transformation controlled by one shape key slider\n- Detailed muscle sculpt and skin texturing\n- Rendered in Blender (Cycles)\n\nCreated by Ahsan VFX"
     }
   ],
   "testimonials": [
