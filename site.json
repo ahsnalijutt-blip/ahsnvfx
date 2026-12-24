@@ -90,12 +90,12 @@
   "addons": [
     {
       "name": "Meta_Gen",
-      "version": "v1.2.3",
+      "version": "v1.2.4",
       "kind": "free",
       "price": "",
-      "url": "https://drive.google.com/file/d/1qrfRlREKmHYmGH6l3w_RP-njo04dglLo/view?usp=sharing",
-      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/Meta_Gen-Poster.png?raw=true",
-      "desc": "**Meta_Gen | Unreal Engine to Blender**\n\nDeveloped by **Ahsn_VFX**\n\nMeta_Gen is an all-in-one Blender addon designed to streamline Unreal Engine MetaHuman workflows with powerful one-click tools.\n\n**Key Features:**\n- One-Click MetaHuman Import with clean topology and all textures.\n- 52 ARKit Blend Shape Baker.\n- One-Click Rigify Control Rig Generator.\n- Mixamo Animation Retargeting.\n- Shape Key Transfer.\n\nSimplify your workflow. Save time. Focus on creating.\n\n**Meta_Gen – Your Ultimate MetaHuman Workflow Solution for Blender.**"
+      "url": "https://drive.google.com/file/d/1TZOc2tL4G5ZnWcFzqm6dy7AWJd54vLKz/view?usp=sharing",
+      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/Meta_Gen%20Android%20Facial%20Mocap.png?raw=true",
+      "desc": "Meta_Gen | Unreal Engine to Blender\n\nDeveloped by Ahsn_VFX\n\nMeta_Gen is an all-in-one Blender addon that streamlines Unreal Engine MetaHuman workflows with powerful one-click tools.\n\nKey Features:\n- One-Click MetaHuman Import with clean topology and all textures\n- 52 ARKit Blend Shape Baker\n- Android Video Facial Motion Capture, free and marker-free\n- One-Click Rigify Control Rig Generator\n- Mixamo Animation Retargeting\n- Shape Key Transfer\n\nSimplify your workflow. Save time. Focus on creating.\n\nMeta_Gen: Your Ultimate MetaHuman Workflow Solution for Blender."
     }
   ],
   "models": [
