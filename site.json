@@ -100,6 +100,15 @@
   ],
   "models": [
     {
+      "name": "Meta-Human DDC file",
+      "kind": "free",
+      "price": "",
+      "url": "https://drive.google.com/file/d/1RgQ-Z1g2xLWXqwichwlNLm0yRp7xtItp/view?usp=sharing",
+      "image": "https://github.com/ahsnalijutt-blip/ahsnvfx/blob/main/Meta-human%20DDC%20file.png?raw=true",
+      "preview": "",
+      "desc": "Free MetaHuman character for practice and learning. Download this ready-to-use .dna file and import it directly into Blender with my addon. The addon fully supports DNA files, so you can follow the tutorial step by step on a real MetaHuman. Perfect for testing, experimenting and building your skills. Free to use for learning and practice."
+    },
+    {
       "name": "Wooden Cart ",
       "kind": "free",
       "price": "",
